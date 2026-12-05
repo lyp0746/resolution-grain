@@ -107,53 +107,169 @@
    "scheme": "custom"
   }
  ],
- "notes": "学术—通俗理论书（双轨：通识7 页；8 部分 39 章；198 表 49 图；正文 405,254 汉字；附录 D 25 行、附录 F 27 条。卷首散文用罗马页码，正文保持原阿拉伯页码。凡不可核断言逐条降为情景（附录 F）；第 39 章单列九处空白；结论强度不超过证据强度。未进 inventory.tsv（系列第十册，作者决定不并入二十四件合集）。",
+ "notes": "学术专著（双子篇，粗码）。印刷版 786 页，8 部分 39 章，附录 A–F、共 6 件。版本 2026-12-02。时间线：近未来情景（2026）；公开记录不可核的条目按 C 级读。",
  "license": "CC-BY-4.0",
  "upload_type": "publication",
  "publication_type": "book",
  "language": "zho",
  "access_right": "open",
- "publication_date": "2026-11-25",
- "version": "2026-11-25",
+ "publication_date": "2026-12-02",
+ "version": "2026-12-02",
  "related_identifiers": [
   {
    "identifier": "https://github.com/lyp0746/resolution-grain",
    "relation": "isSupplementedBy",
+   "resource_type": "software",
    "scheme": "url"
   },
   {
    "identifier": "https://github.com/lyp0746/series-workspace",
    "relation": "isPartOf",
+   "resource_type": "software",
    "scheme": "url"
   },
   {
-   "identifier": "10.5281/zenodo.24227057",
-   "relation": "isPartOf",
+   "identifier": "10.5281/zenodo.24739556",
+   "relation": "cites",
+   "resource_type": "publication",
    "scheme": "doi"
   },
   {
-   "identifier": "10.5281/zenodo.24227371",
-   "relation": "isPartOf",
+   "identifier": "10.5281/zenodo.24739681",
+   "relation": "cites",
+   "resource_type": "publication",
    "scheme": "doi"
   },
   {
-   "identifier": "10.5281/zenodo.24239205",
-   "relation": "isPartOf",
+   "identifier": "10.5281/zenodo.24739716",
+   "relation": "cites",
+   "resource_type": "publication",
    "scheme": "doi"
   },
   {
-   "identifier": "10.5281/zenodo.24239322",
-   "relation": "isPartOf",
+   "identifier": "10.5281/zenodo.24739795",
+   "relation": "cites",
+   "resource_type": "publication",
    "scheme": "doi"
   },
   {
-   "identifier": "10.5281/zenodo.24239360",
-   "relation": "isPartOf",
+   "identifier": "10.5281/zenodo.24739872",
+   "relation": "cites",
+   "resource_type": "publication",
    "scheme": "doi"
   },
   {
-   "identifier": "10.5281/zenodo.24239580",
-   "relation": "isPartOf",
+   "identifier": "10.5281/zenodo.24740014",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740187",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740221",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740306",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740356",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740412",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740492",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740530",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740596",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740695",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740798",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740844",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740881",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740926",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24740987",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24741024",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24741071",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24741100",
+   "relation": "cites",
+   "resource_type": "publication",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.5281/zenodo.24741125",
+   "relation": "cites",
+   "resource_type": "publication",
    "scheme": "doi"
   }
  ],

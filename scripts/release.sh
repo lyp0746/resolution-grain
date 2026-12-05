@@ -5,7 +5,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
 [ -f .env.build ] && . ./.env.build
 PY="${PYTHON:-python}"
-BASE="${BASE:-mind-forks}"
+BASE="${BASE:-resolution-grain}"
 
 echo "== 构建最新产物 =="
 bash scripts/build.sh >/dev/null
