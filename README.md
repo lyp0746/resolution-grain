@@ -176,12 +176,12 @@ bash scripts/selfcheck.sh          # 七项自查：结构／引用／目录／�
 
 ## 八、系列 ｜ The series
 
-《有限系统的取舍》九本书 ＋ 十五篇工作论文 ＋ 一部合集（共 24 件，以 `../inventory.tsv` 为准）。
+《有限系统的取舍》十本书 ＋ 十五篇工作论文 ＋ 一部合集（共 26 件，以 `../inventory.tsv` 为准）。
 本书是**第十册**，按作者决定：**不进入 `inventory.tsv`、不进合集**；归档记录见
 `_zenodo/published_resolution-grain.json` 与 `_zenodo/REGISTRY.md`「未入册」一节。
 
 *Item 10 of the series The Tradeoffs of Finite Systems. By the author's decision it is **not** counted
-in `inventory.tsv` and **not** included in the 24-item collection.*
+not in the registry and **not** included in the collection.*
 
 ---
 
