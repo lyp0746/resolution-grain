@@ -6,9 +6,9 @@
 > **系列**：《有限系统的取舍》第十册（未入 `inventory.tsv`、不进合集）
 > **上一版本**：2026-11-21，DOI [10.5281/zenodo.24413735](https://doi.org/10.5281/zenodo.24535619)（概念 DOI [10.5281/zenodo.24339909](https://doi.org/10.5281/zenodo.24339909)）
 > **本版 DOI**：[10.5281/zenodo.24535619](https://doi.org/10.5281/zenodo.24535619)（776 页；概念 DOI 10.5281/zenodo.24339909 不变）
-> **当前版本**：**2026-11-26**（本地修订，**尚未发布**）——**8 部分 39 章**；正文 **406,453 汉字**；199 表／49 图；印刷版 **786 页**（合一版 812 页，阅读版 987 页）（EPUB／网页版／Markdown 齐备）
+> **当前版本**：**2026-12-19**（本地修订，**尚未发布**）——**8 部分 39 章**；正文 **406,630 汉字**；199 表／49 图；印刷版 **790 页**（合一版 816 页，阅读版 990 页）（EPUB／网页版／Markdown 齐备）
 > **本版新增**：§33.6 由五个动作扩为**六个**（新增「纲领型」：锚搬进一份可按期修改的纲领，纠错取决于条文里有没有「判自己错」的程序），并补**表 33.5「六个动作，四格：锚、分类器、纠错、代价」**；此后两张表顺延为表 33.6／33.7。
-> **付印版**：**2026-11-26**（786 页；合一版 812 页）。不发布，不覆盖已发布 DOI；要发布时概念 DOI 不变、版本 DOI 另取。
+> **付印版**：**2026-11-26**（790 页；合一版 816 页）。不发布，不覆盖已发布 DOI；要发布时概念 DOI 不变、版本 DOI 另取。
 > **许可**：CC BY 4.0 ｜ **下载**：见 [Releases](../../releases)，**先看 `resolution-grain-print.pdf`**（印刷版，默认预览）
 
 ---
@@ -26,8 +26,8 @@ cost of cut points into the ledger gives two scaling laws; recoding costs once e
 and return are asymmetric (bandwidth `2C`). Nothing is claimed beyond its evidence: every number is
 graded A/B/C, and every chapter ends with what would refute it.
 
-**What is new in the 2026-11-26 local revision.** Eight parts, thirty-nine chapters, 786 pages
-(812 in the bound-in edition with the prefatory essay, 987 in the e-reader layout). §33.6 gains a
+**What is new in the 2026-11-26 local revision.** Eight parts, thirty-nine chapters, 790 pages
+(816 in the bound-in edition with the prefatory essay, 990 in the e-reader layout). §33.6 gains a
 sixth action — *programme-type* codes, where the anchor moves into a revisable document and error
 correction depends on whether that document contains a clause letting the code judge itself —
 with a four-fold comparison table (T33.5: anchor, classifier, correction, who pays). Two tables
@@ -84,9 +84,9 @@ v* = (T + λ) / (2w)        分辨率是「工夫 + 疲劳」与「错了有多�
 | 结构 Structure | 8 部分 39 章；正文 362 节 ＋ 附录与后置 55 节 |
 | 正文 Body text | **406,453** 汉字（全书 449,091） |
 | 表／图 Tables / figures | **199** 表 ／ **49** 图 |
-| 印刷版 Print edition | **786** 页（A4，含封面与四级目录书签） |
-| 合一版 Bound-in edition | **812** 页（A4，卷首《得鹿梦鱼》26 ＋ 正文 786） |
-| 阅读版 E-reader | **987** 页（重排；EPUB 3／网页／Markdown 齐备） |
+| 印刷版 Print edition | **790** 页（A4，含封面与四级目录书签） |
+| 合一版 Bound-in edition | **816** 页（A4，卷首《得鹿梦鱼》26 ＋ 正文 790） |
+| 阅读版 E-reader | **990** 页（重排；EPUB 3／网页／Markdown 齐备） |
 | 术语／索引 Terms / index | 术语 **138** 条 ／ 索引 **154** 条 |
 | 证据分级 Evidence grades | A（官方可复现）／B（稳定公开估计）／C（稀疏·构造·思辨） |
 | 否证线 Falsification lines | **26** 条在表（附录 F.1）＋ 各章“反例与边界” |
